@@ -11,7 +11,8 @@
 1) Circuit 1 was constructed as shown in the Assembly Procedures and the voltages were measured with respect to ground at each node. The voltage across the various components were determined. The current through the circuit was then calculated using ohms law, the resistance and voltage drop across the resistor. This was done for the switch activated and deactivated.
 2) Circuit 2 was then constructed as shown in the Assembly Procedures and the voltages were measured with respect to ground at each node. The voltage across the various components were determined. The current through the circuit was then calculated using ohms law, the resistance and voltage drop across each of the resistors. This was done for the switch activated and deactivated.
 3) Circuit 3 was then constructed as shown in the Assembly Procedures.
-*
+* The Potentiometer was then adjusted to the point where the LED just turned on and the voltages were measured with respect to ground at each node.
+* The potentiometer was then adjusted to the point where the LED just reached its brightest setting and the voltages were measured with respect to ground at each node.
 ```
 void setup() {
   pinMode (11, OUTPUT);
@@ -34,6 +35,7 @@ void loop() {
   delay(10000);
 }
 ```
+
 # Test Results
 
 # Discussion
