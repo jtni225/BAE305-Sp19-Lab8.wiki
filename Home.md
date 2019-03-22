@@ -76,7 +76,7 @@ Part 2:
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Lab8part2%20-%20Copy.png)
 
 Part 3:  
-![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Lab%208%20part%203.png)
+![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Lab8part3%20-%20Copy.png)
 
 
 # Discussion
