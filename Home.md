@@ -1,9 +1,17 @@
 # Lab 8 - Transistors and Transistor Switches 
 # By: Amelia Bolin, James Nichols and Thomas Ruggles
 # Summary
-The purpose of this lab was to measure voltages at different nodes using a variety of resistors along with a transistor in three separate circuits. This is to show that, depending on which resistors are used, the 
+The purpose of this lab was to measure voltages at different nodes using a variety of components along with a transistor in three separate circuits. This is to show that, depending on which components are used, transistors can be used for a variety of purposes to achieve a desirable voltage across a component. This was shown using resistors, potentiometers, LED's, and arduino. Current was calculated using Ohm's Law (V=IR) as shown in the tables below.     
 # Materials
-
+* Arduino
+* Breadboard
+* Fluke Multimeter
+* Wires
+* DC Power Supply (5V)
+* Resistors (270, 1K, 1K) 
+* LED
+* Potentiometer
+* Transistor
 # Assembly Procedures
 The circuits used in this lab were constructed using the following schematics
 
