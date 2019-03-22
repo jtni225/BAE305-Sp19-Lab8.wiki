@@ -78,6 +78,7 @@ Part 2:
 Part 3:  
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/L8P3final.png)
 
+![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Lab%208%20Graph.png)
 
 # Discussion
 Discussion  Question:  How  does  the  current through the button compare between circuits 1 and 2
