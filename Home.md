@@ -5,6 +5,10 @@
 
 # Assembly Procedures
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%201.png)
+![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%202.png)
+![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%203.png)
+![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%204.png)
+![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%205.png)
 # Test Equipment
 
 # Test Procedures
