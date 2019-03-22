@@ -81,15 +81,4 @@ Part 3:
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Lab%208%20Graph.png)
 
 # Discussion
-How  does  the  current through the button compare between circuits 1 and 2
-The current through the button is greater in circuit one due to the resistor and diode placement. There is no resistance between the voltage source and the button in circuit two, resulting in very little current passing through.
-
-What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?
-
-What  is  the  voltage  drop  (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED? Our maximum voltage drop across the transitor was ,7 V, as discussed in the transiitor lectures. At this point, the current was
-
-How much current is going through the  motor?  How  does  this  compare  to  the  current  that  the  LED  circuit used?  
-
-If  the  switch  was  only  just  barely  able  to  meet  the  current requirements of the LED, could it support the motor directly or would the transistor switch be required?
-
-How does the gain and saturation voltage vary between the circuit configurations?
+One of the main issues we had in this lab was getting our 
