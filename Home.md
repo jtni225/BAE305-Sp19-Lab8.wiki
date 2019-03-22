@@ -1,6 +1,7 @@
 # Lab 8 - Transistors and Transistor Switches 
 # By: Amelia Bolin, James Nichols and Thomas Ruggles
 # Summary
+The purpose of this lab was to measure voltages at different nodes using a variety of resistors along with a transistor in three separate circuits. This is to show that, depending on which resistors are used, the 
 # Materials
 
 # Assembly Procedures
