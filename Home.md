@@ -30,6 +30,12 @@ Laptop with Arduino software
 * The Potentiometer was then adjusted to the point where the fan motor just turned on and the voltages were measured with respect to ground at each node.
 * The potentiometer was then adjusted to the point where the fan motor just reached its fastest setting and the voltages were measured with respect to ground at each node.
 * Four random values in between these two points were selected and the voltages were measured with respect to ground at each node.
+6) The potentiometer in circuit 5 was then replaced with the Arduino connecting a PWM pin to node T6. The following Arduino program was created to control fan speed looping through the follow states:
+a.	Off: 10 seconds
+b.	Ramp Up: 30 seconds
+c.	Full Speed: 10 seconds
+d.	Ramp Down: 30 seconds
+
 ```
 void setup() {
   pinMode (11, OUTPUT);
