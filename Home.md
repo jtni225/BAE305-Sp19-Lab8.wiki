@@ -25,7 +25,11 @@ Laptop with Arduino software
 * The Potentiometer was then adjusted to the point where the LED just turned on and the voltages were measured with respect to ground at each node.
 * The potentiometer was then adjusted to the point where the LED just reached its brightest setting and the voltages were measured with respect to ground at each node.
 * Four random values in between these two points were selected and the voltages were measured with respect to ground at each node.
-2) Circuit 4 was then constructed as shown in the Assembly Procedures and the voltages were measured with respect to ground at each node. The voltage across the various components were determined. The current through the circuit was then calculated using ohms law, the resistance and voltage drop across each of the resistors. This was done for the switch activated and deactivated.
+4) Circuit 4 was then constructed as shown in the Assembly Procedures and the voltages were measured with respect to ground at each node. The voltage across the various components were determined. The current through the circuit was then calculated using ohms law, the resistance and voltage drop across each of the resistors. This was done for the switch activated and deactivated.
+5) Circuit 5 was then constructed as shown in the Assembly Procedures.
+* The Potentiometer was then adjusted to the point where the fan motor just turned on and the voltages were measured with respect to ground at each node.
+* The potentiometer was then adjusted to the point where the fan motor just reached its fastest setting and the voltages were measured with respect to ground at each node.
+* Four random values in between these two points were selected and the voltages were measured with respect to ground at each node.
 ```
 void setup() {
   pinMode (11, OUTPUT);
