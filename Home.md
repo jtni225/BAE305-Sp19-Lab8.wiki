@@ -60,5 +60,10 @@ void loop() {
 ```
 
 # Test Results
+![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%205.png)
+
+![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%205.png)
+
+
 
 # Discussion
