@@ -81,4 +81,4 @@ Part 3:
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Lab%208%20Graph.png)
 
 # Discussion
-One of the main issues we had in this lab was getting our 
+The only large issue we ran into in this lab was the coding. Our problem was getting our loop to run correctly to increase the fan speed over time. We had to determine the stepping so that the fan did not reach max speed halfway through the time interval. 
