@@ -4,10 +4,16 @@
 # Materials
 
 # Assembly Procedures
+The circuits used in this lab were constructed using the following schematics
+Circuit 1:
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%201.png)
+Circuit 2:
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%202.png)
+Circuit 3:
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%203.png)
+Circuit 4:
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%204.png)
+Circuit 5:
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%205.png)
 # Test Equipment
 
