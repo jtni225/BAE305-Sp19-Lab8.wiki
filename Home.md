@@ -5,6 +5,7 @@
 
 # Assembly Procedures
 The circuits used in this lab were constructed using the following schematics
+
 Circuit 1:
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%201.png)
 Circuit 2:
