@@ -69,11 +69,11 @@ void loop() {
 ```
 
 # Test Results
-Part 1:
+Part 1:  
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/lab8part1%20-%20Copy.png)
 
 Part 2:  
-![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Lab%208%20part%202.png)
+![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Lab8part2%20-%20Copy.png)
 
 Part 3:  
 ![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Lab%208%20part%203.png)
