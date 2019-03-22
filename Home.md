@@ -4,8 +4,7 @@
 # Materials
 
 # Assembly Procedures
-![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%201.pdf)
-![](https://github.com/jtni225/BAE305-Sp19-Lab8/blob/master/Circuit%201)
+
 # Test Equipment
 
 # Test Procedures
